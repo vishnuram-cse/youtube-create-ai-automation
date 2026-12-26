@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Private Config & Secrets
+.env
+config.json
+
+# Runtime Logs & State
+automation_progress.json
+account_usage_report.txt
+
+# Personal Media
+*.mp4
+female.jpg
+male.jpg

@@ -1,0 +1,16 @@
+{
+  "device_ip": "192.168.1.100:5555",
+  "html_files": [
+    "examples/scenes_1_to_30.html"
+  ],
+  "female_image_path": "assets/female.jpg",
+  "male_image_path": "assets/male.jpg",
+  "phone_gallery_dir": "/sdcard/DCIM/Camera",
+  "google_accounts": [
+    "account1@gmail.com",
+    "account2@gmail.com"
+  ],
+  "gen_timeout": 300,
+  "export_timeout": 600,
+  "import_timeout": 600
+}
