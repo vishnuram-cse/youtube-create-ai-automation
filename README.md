@@ -19,16 +19,6 @@
 
 ---
 
-<!--## 🎥 Demo
-
-<!-- Record a 15-20s screen recording of the phone + terminal running side-by-side and convert to GIF -->
-<div align="center">
-  <img src="assets/demo.gif" alt="Live Automation Demo" width="85%" />
-  <p><i>Unattended 60-scene AI video generation, auto-export, account rotation, and final merge over Wi-Fi ADB.</i></p>
-</div>-->
-
----
-
 ## 🚀 Key Features
 
 - **🔓 Zero-Touch End-to-End Pipeline:** Parses 60+ consecutive scene prompts from offline HTML dashboards and drives the **YouTube Create** Android app completely unattended over Wi-Fi ADB.
